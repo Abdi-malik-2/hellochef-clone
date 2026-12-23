@@ -1,0 +1,269 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.page1{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+.navbar{
+ height: 40%;
+ width: 100%;
+ align-items: center;
+ background: linear-gradient(black,red,white,green);
+ display: flex;
+ flex-direction: column;
+ }
+ .main{
+    height: 80%;
+    width: 100%;
+    display: flex;
+   
+  
+    
+
+ }
+ .frige{
+    height: 15%;
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 250px;
+    margin-right: 20px;
+   
+
+ }
+ .frige button{
+   height: 40%;
+   width: 70%;
+   background: linear-gradient(black,red,white,green);
+   border-radius: 40px;
+   margin-left: -20px;
+    justify-content: space-between;
+ }
+ .frige img{
+   height: 100%;
+   width: 50%;
+   margin-right: 20px;
+ }
+  .boot{
+    height: 15%;
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 250px;
+   
+
+ }
+ .boot button{
+   height: 40%;
+   width: 70%;
+   background: linear-gradient(black,red,white,green);
+   border-radius: 40px;
+   margin-left: -20px;
+ }
+ .boot img{
+   height: 100%;
+   width: 50%;
+   margin-right: 20px;
+ }
+  .bag{
+    height: 15%;
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 250px;
+     margin-right: 30px;
+   
+
+ }
+ .bag button{
+   height: 40%;
+   width: 70%;
+   background: linear-gradient(black,red,white,green);
+   border-radius: 40px;
+   margin-left: -20px;
+ }
+ .bag img{
+   height: 100%;
+   width: 50%;
+   margin-right: 20px;
+ }
+   .books{
+    height: 15%;
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 250px;
+     margin-right: 20px;
+     
+   
+
+ }
+ .books button{
+   height: 40%;
+   width: 70%;
+   background: linear-gradient(black,red,white,green);
+   border-radius: 40px;
+   margin-left: -20px;
+ }
+ .books img{
+   height: 100%;
+   width: 50%;
+   margin-right: 20px;
+ }
+  .lab{
+    height: 15%;
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 250px;
+    margin-right: 20px;
+   
+
+ }
+ .lab button{
+   height: 40%;
+   width: 70%;
+   background: linear-gradient(black,red,white,green);
+   border-radius: 40px;
+   margin-left: -20px;
+ }
+ .lab img{
+   height: 100%;
+   width: 50%;
+   margin-right: 20px;
+ }
+  .pen{
+    height: 15%;
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 250px;
+    margin-right: 20px;
+   
+
+ }
+ .pen button{
+   height: 40%;
+   width: 70%;
+   background: linear-gradient(black,red,white,green);
+   border-radius: 40px;
+   margin-left: -20px;
+ }
+ .pen img{
+   height: 100%;
+   width: 50%;
+   margin-right: 20px;
+ }
+ 
+ .sbook{
+    height: 15%;
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 250px;
+    margin-right: 20px;
+   
+
+ }
+ .sbook button{
+   height: 40%;
+   width: 70%;
+   background: linear-gradient(black,red,white,green);
+   border-radius: 40px;
+   margin-left: -20px;
+   margin-top: 20px;
+ }
+ .sbook img{
+   height: 100%;
+   width: 50%;
+   margin-right: 20px;
+ }
+ .mic1{
+    height: 15%;
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 250px;
+    margin-right: 20px;
+    
+   
+
+ }
+ .mic1 button{
+   height: 40%;
+   width: 70%;
+   background: linear-gradient(black,red,white,green);
+   border-radius: 40px;
+   margin-left: -20px;
+   
+ }
+ .mic1 img{
+   height: 100%;
+   width: 50%;
+   margin-right: 20px;
+ }
+ .mic2{
+    height: 15%;
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 250px;
+    margin-right: 20px;
+    
+    
+
+   
+
+ }
+ .mic2 button{
+   height: 40%;
+   width: 70%;
+   background: linear-gradient(black,red,white,green);
+   border-radius: 40px;
+   margin-left: -20px;
+ }
+ .mic2 img{
+   height: 100%;
+   width: 50%;
+   margin-right: 20px;
+ }
+ .page2{
+   height: 30vh;
+   width: 100%;
+   background-color: salmon;
+
+   
+ }
+ .content{
+   height: 60%;
+   width: 100%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+ }
+ .content h4{
+   font-size: 15px;
+
+ }
+ .content h1{
+   margin-top: 80px;
+   font-weight: 500;
+ }
